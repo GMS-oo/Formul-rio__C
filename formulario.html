@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <H1>Cadastro</H1>
+<form id="form-cadastro" onsubmit="cadastrar(event)">
+
+        <label for="nome">Nome:</label>
+        <input id="nome" placeholder="Digite seu nome" type="text" required>
+        
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input id="email" placeholder="Digite seu email" type="email" required>
+        
+        <br><br>
+
+        <label for="senha">Senha:</label>
+        <input id="senha" placeholder="Digite sua senha" type="password" required>
+        
+        <br><br>
+
+        <button id="btn-cadastrar" type="submit">
+            Cadastrar
+        </button>
+
+    </form>
+</body>
+</html>
